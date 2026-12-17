@@ -74,9 +74,13 @@ Tài liệu tổng hợp các công thức trọng tâm qua 6 chương, được
 * **Tách $p, o$ ở hệ thập phân:**
   * $p = \text{địa chỉ logic} \operatorname{div} s$
   * $o = \text{địa chỉ logic} \operatorname{mod} s$
-* **Địa chỉ vật lý (khi trang $p$ ánh xạ sang khung $f$):**
-  $$\text{địa chỉ vật lý} = f \times s + o$$
-  *(Hoặc ghép bit $f$ với $o$).*
+- **Địa chỉ vật lý:** địa chỉ vật lý = cơ sở + địa chỉ logic *(với phân đoạn là* $\text{cơ sở}_s + o$*).*
+
+- **Tách $p, o$ ở hệ thập phân:**
+  - $p = \text{địa chỉ logic} \text{ div } s$
+  - $o = \text{địa chỉ logic} \text{ mod } s$
+
+- **Địa chỉ vật lý (khi trang $p$ ánh xạ sang khung $f$):** địa chỉ vật lý $= f \times s + o$ *(hoặc ghép bit* $f$ *với* $o$*).*
 * **Kích thước bảng trang (hệ $32\text{ bit}$, trang $4\text{ KB}$, mỗi ô $4\text{ B}$):**
   * $2^{20}\text{ ô} \times 4\text{ B} = 4\text{ MB}$ mỗi tiến trình.
   * Mỗi bảng 1 mức gồm $1024\text{ ô} \times 4\text{ B} = 4\text{ KB}$.
